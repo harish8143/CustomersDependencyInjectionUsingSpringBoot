@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    <bean id="Customers" class="com.CustomersBank.Customers" >
+<!--     <property name="name" value="Harish"></property>
+    <property name="phone" value="898778998"></property>
+    <property name="Address" ref="address"></property> -->
+    
+    <constructor-arg name="name" value="Asshu"></constructor-arg>
+    <constructor-arg name="phone" value="897876709"></constructor-arg>
+    <constructor-arg name="Address" ref="address"></constructor-arg>
+    
+    </bean>
+    
+    <bean id="address" class="com.AdressOfBank.Address">
+  <!--   <property name="street" value="Gachibowli"></property>
+    <property name="city" value="Hyderabad"></property> -->
+    
+    <constructor-arg name="street" value="HitechCity"></constructor-arg>
+    <constructor-arg name="city" value="Hyderabad"></constructor-arg>
+    </bean>
+
+</beans>
